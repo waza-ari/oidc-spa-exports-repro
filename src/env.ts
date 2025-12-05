@@ -4,6 +4,9 @@ import { z } from 'zod'
 export const env = createEnv({
   server: {
     SERVER_URL: z.string().url().optional(),
+    OIDC_USE_MOCK: z.boolean().optional(),
+    OIDC_ISSUER_URI: z.url().optional(),
+    OIDC_CLIENT_ID: z.string().optional(),
   },
 
   /**
