@@ -1,0 +1,21 @@
+{
+  "projectName": "makerspace-frontend-v2",
+  "mode": "file-router",
+  "typescript": true,
+  "tailwind": true,
+  "packageManager": "pnpm",
+  "addOnOptions": {},
+  "git": true,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "biome",
+    "nitro",
+    "start",
+    "form",
+    "shadcn",
+    "t3env",
+    "table",
+    "tanstack-query"
+  ]
+}
